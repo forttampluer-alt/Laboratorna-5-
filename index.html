@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Реєстраційна форма</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <main class="page">
+        <form class="registration-form" action="#" method="get">
+            <h1>Реєстраційна форма</h1>
+
+            <div class="form-group">
+                <label for="username">Ім’я користувача</label>
+                <input
+                    type="text"
+                    id="username"
+                    name="username"
+                    placeholder="Введіть ваше ім’я"
+                    minlength="2"
+                    maxlength="50"
+                    autocomplete="name"
+                    required
+                >
+            </div>
+
+            <div class="form-group">
+                <label for="email">Пошта користувача</label>
+                <input
+                    type="email"
+                    id="email"
+                    name="email"
+                    placeholder="example@email.com"
+                    autocomplete="email"
+                    required
+                >
+            </div>
+
+            <div class="form-group">
+                <label for="city">Оберіть місто</label>
+                <select id="city" name="city" required>
+                    <option value="" selected disabled>Оберіть місто</option>
+                    <option value="dnipro">Дніпро</option>
+                    <option value="kyiv">Київ</option>
+                    <option value="lviv">Львів</option>
+                    <option value="odesa">Одеса</option>
+                    <option value="kharkiv">Харків</option>
+                    <option value="vinnytsia">Вінниця</option>
+                    <option value="zaporizhzhia">Запоріжжя</option>
+                </select>
+            </div>
+
+            <div class="form-group">
+                <label for="password">Пароль</label>
+                <input
+                    type="password"
+                    id="password"
+                    name="password"
+                    placeholder="Введіть пароль"
+                    minlength="8"
+                    maxlength="30"
+                    autocomplete="new-password"
+                    required
+                >
+            </div>
+
+            <div class="agreement">
+                <input type="checkbox" id="consent" name="consent" required>
+                <label for="consent">Згода на обробку персональних даних</label>
+            </div>
+
+            <button type="submit">Зареєструватись</button>
+        </form>
+    </main>
+</body>
+</html>
